@@ -1,0 +1,32 @@
+/* login */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .illustration-section {
+        justify-content: center;
+    }
+    .social-signin {
+        justify-content: center;
+    }
+}
+
+
+/* register */
+@media (max-width: 850px) {
+    .wrapper {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 50px;
+    }
+    
+    .content-left h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .form-card {
+        margin-top: 30px;
+    }
+}
